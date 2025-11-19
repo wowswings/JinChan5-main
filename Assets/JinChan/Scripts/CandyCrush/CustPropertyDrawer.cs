@@ -1,6 +1,8 @@
 using UnityEngine;
-using UnityEditor;
 using System.Collections;
+
+#if UNITY_EDITOR
+using UnityEditor;
 
 [CustomPropertyDrawer(typeof(ArrayLayout))]
 public class CustPropertyDrawer : PropertyDrawer
@@ -39,3 +41,5 @@ public class CustPropertyDrawer : PropertyDrawer
 		return 18f * 10;
 	}
 }
+
+#endif

@@ -1,6 +1,5 @@
 using UnityEngine.UI;
 using System.Collections;
-using UnityEditor.ShaderGraph.Drawing.Inspector.PropertyDrawers;
 using TMPro;
 using UnityEngine;
 using UnityEngine.SceneManagement;
@@ -613,7 +612,7 @@ IEnumerator EventEleven()
         }
         if (eventPos == 11)
         {
-            StartCoroutine(EventTen());
+            StartCoroutine(EventEleven());
         }
     }
 }
